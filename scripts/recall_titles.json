@@ -28,5 +28,8 @@
  "26V757000": "Rearview Mirror Mount Adhesive May Loosen, Mirror May Detach in Crash",
  "26V760000": "Incorrect Powertrain Configuration May Cause Loss of Drive Power",
  "26V765000": "Air Bag Inflators May Rupture",
- "26V766000": "Loose Upper Control Arm Fasteners May Cause Ball Joint Separation"
+ "26V766000": "Loose Upper Control Arm Fasteners May Cause Ball Joint Separation",
+ "26V772000": "ECM Software May Allow Vehicle to Exceed Tire Speed Rating",
+ "26V773000": "Engine Cooling Fan Bearing May Fail And Overheat",
+ "26V775000": "Turbocharger Oil Supply Line May Loosen and Leak Oil"
 }
