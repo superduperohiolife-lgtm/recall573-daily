@@ -31,6 +31,9 @@
  "26V766000": "Loose Upper Control Arm Fasteners May Cause Ball Joint Separation",
  "26V772000": "ECM Software May Allow Vehicle to Exceed Tire Speed Rating",
  "26V773000": "Engine Cooling Fan Bearing May Fail And Overheat",
+ "26V774000": "Left-Hand Low Beam Headlamp May Be Inoperative/FMVSS 108",
  "26V775000": "Turbocharger Oil Supply Line May Loosen and Leak Oil",
+ "26V776000": "High-Pressure Fuel Pump May Leak Fuel",
+ "26V777000": "Instrument Panel Cluster Display May Become Blank",
  "26V782000": "Cracked Catalytic Converter May Let Carbon Monoxide Into Cabin"
 }
