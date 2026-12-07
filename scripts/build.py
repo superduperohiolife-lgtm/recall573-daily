@@ -76,7 +76,8 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def http_get(url, binary=False, tries=3):
+def http_get(url, binary=False, tries=5):
+    # NHTSA 側の一時的な不調でビルド全体が落ちないよう、待ち時間を 10→20→40→60 秒と延ばして再試行する
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
@@ -85,7 +86,8 @@ def http_get(url, binary=False, tries=3):
             return data if binary else data.decode("utf-8")
         except Exception as e:  # noqa: BLE001
             log(f"  retry {i + 1}/{tries}: {url} ({e})")
-            time.sleep(3 * (i + 1))
+            if i + 1 < tries:
+                time.sleep(min(60, 10 * 2 ** i))
     raise RuntimeError(f"GET failed: {url}")
 
 
