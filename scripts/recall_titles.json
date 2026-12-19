@@ -46,5 +46,6 @@
  "26V809000": "Front Passenger Air Bag Inflator May Rupture",
  "26V813000": "Incorrect Powertrain Control Module Software May Allow Rollaway",
  "26V814000": "Front Passenger Air Bag May Deploy Improperly",
- "26V815000": "Center High-Mounted Brake Light May Fail"
+ "26V815000": "Center High-Mounted Brake Light May Fail",
+ "26V819000": "Do Not Ride: Generator Wiring Connector May Overheat"
 }
