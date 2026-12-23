@@ -47,8 +47,12 @@
  "26V813000": "Incorrect Powertrain Control Module Software May Allow Rollaway",
  "26V814000": "Front Passenger Air Bag May Deploy Improperly",
  "26V815000": "Center High-Mounted Brake Light May Fail",
+ "26V816000": "Engine Machining Debris May Cause Bearing Failure and Engine Stall",
+ "26V817000": "Cracked Exhaust Camshaft May Snap and Cause Engine Stall",
  "26V819000": "Do Not Ride: Generator Wiring Connector May Overheat",
  "26V820000": "Unsecured Rear Seat Backrest Bracket May Let Backrest Fold Down",
  "26V821000": "Instrument Cluster Software May Not Display Required Information",
- "26V823000": "Loose Instrument Panel Bolts May Cause Air Bag to Deploy Improperly"
+ "26V823000": "Loose Instrument Panel Bolts May Cause Air Bag to Deploy Improperly",
+ "26V825000": "Rear Lower Control Arm May Fracture Causing Loss of Vehicle Control",
+ "26V826000": "Driver Air Bag Inflator May Rupture"
 }
