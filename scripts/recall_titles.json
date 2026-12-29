@@ -54,5 +54,6 @@
  "26V821000": "Instrument Cluster Software May Not Display Required Information",
  "26V823000": "Loose Instrument Panel Bolts May Cause Air Bag to Deploy Improperly",
  "26V825000": "Rear Lower Control Arm May Fracture Causing Loss of Vehicle Control",
- "26V826000": "Driver Air Bag Inflator May Rupture"
+ "26V826000": "Driver Air Bag Inflator May Rupture",
+ "26V833000": "Audio Display Controller Software May Prevent Rearview Camera Image"
 }
