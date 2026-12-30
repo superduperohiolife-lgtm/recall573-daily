@@ -55,5 +55,11 @@
  "26V823000": "Loose Instrument Panel Bolts May Cause Air Bag to Deploy Improperly",
  "26V825000": "Rear Lower Control Arm May Fracture Causing Loss of Vehicle Control",
  "26V826000": "Driver Air Bag Inflator May Rupture",
- "26V833000": "Audio Display Controller Software May Prevent Rearview Camera Image"
+ "26V833000": "Audio Display Controller Software May Prevent Rearview Camera Image",
+ "26V838000": "Seat Recliner Mechanism May Fail To Lock/FMVSS 207",
+ "26V839000": "Electric Brake Booster Motor May Seize Causing Loss of ABS/ESC",
+ "26V840000": "Secondary Hood Latch May Fail",
+ "26V841000": "Instrument Panel Cluster Software May Cause Blank Display",
+ "26V843000": "Windshield Wipers May Fail",
+ "26V844000": "Instrument Cluster Software May Not Illuminate Speedometer/Telltales"
 }
